@@ -1,0 +1,1 @@
+There is a bug with the game window size. If the open size is smaller than the game, get the size on line 21 and 22. 
